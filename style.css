@@ -1,0 +1,253 @@
+/* ==========================================================================
+   1. ESTILIZAÇÃO GERAL DA PÁGINA 
+   ========================================================================== */
+
+/* Define a fonte minimalista, cor do texto padrão e o fundo rosa claro de todo o site */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Fonte limpa e minimalista */
+    letter-spacing: 0.5px; /* Espaçamento sutil entre as letras */
+    line-height: 1.7; /* Altura de linha para melhorar a leitura */
+    margin: 0;
+    padding: 0;
+    background-color: #ffc5d8; /* Rosa claro delicado para o fundo */
+    color: #1A1A1A; /* Preto suave para o texto principal */
+}
+
+/* Alinha e define o espaçamento do bloco principal que envolve o conteúdo */
+main {
+    max-width: 750px; /* Largura máxima centralizada */
+    margin: 40px auto; /* Margem de 40px acima/abaixo e centraliza nas laterais */
+    padding: 30px; /* Espaçamento interno para afastar o texto das bordas */
+    background: #FFFFFF; /* Fundo branco puro para destacar o conteúdo do fundo rosa */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Sombra bem leve e moderna */
+    border-radius: 8px; /* Cantos levemente arredondados */
+}
+
+
+/* ==========================================================================
+   2. CABEÇALHO (HEADER)
+   ========================================================================== */
+
+/* Estiliza o topo da página usando um tema preto elegante com detalhe em dourado */
+header {
+    background-color: #111111; /* Preto absoluto */
+    color: #FFFFFF; /* Letras em branco */
+    padding: 50px 20px; /* Espaçamento generoso interno */
+    text-align: center; /* Alinhamento centralizado do texto */
+    border-bottom: 3px solid #D4AF37; /* Linha de divisão inferior em Doutado */
+}
+
+/* Destaca o título principal do site */
+header h1 {
+    margin: 0;
+    font-size: 2.4em;
+    font-weight: 300; /* Peso de fonte mais fino para parecer minimalista */
+    text-transform: uppercase; /* Letras maiúsculas */
+    letter-spacing: 3px; /* Espaçamento elegante entre as letras */
+    color: #D4AF37; /* Título principal em Dourado */
+}
+
+/* Subtítulo do cabeçalho */
+header p {
+    margin: 10px 0 0;
+    font-size: 1.1em;
+    font-weight: 300;
+    color: #E0E0E0; /* Branco acinzentado */
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================================================
+   3. MENU DE NAVEGAÇÃO (NAV)
+   ========================================================================== */
+
+/* Estiliza a barra de navegação fixando-a no topo ao rolar a página */
+nav {
+    background-color: #1A1A1A; /* Fundo Preto */
+    padding: 12px;
+    position: sticky; /* Menu fixo no topo ao rolar */
+    top: 0;
+    z-index: 1000; /* Garante que o menu fique por cima de outros elementos */
+    text-align: center;
+}
+
+/* Remove os marcadores de bolinha da lista do menu e faz o alinhamento flexível */
+nav ul {
+    list-style: none; /* Remoção dos marcadores da lista exigida no requisito */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Alinha os itens em linha horizontal */
+    justify-content: center; /* Centraliza a lista de links */
+    flex-wrap: wrap; /* Permite quebrar linha em telas pequenas de celular */
+}
+
+/* Espaçamento individual de cada item do menu */
+nav ul li {
+    margin: 5px 18px;
+}
+
+/* Estilização inicial de como os links aparecem */
+nav ul li a {
+    color: #FFFFFF; /* Texto branco */
+    text-decoration: none; /* Remove o sublinhado padrão do link */
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease; /* Transição suave de cor para o efeito hover */
+}
+
+/* Efeito Hover: Destaca o menu em dourado quando o usuário passa o mouse por cima */
+nav ul li a:hover {
+    color: #D4AF37; /* Muda a cor para dourado */
+}
+
+
+/* ==========================================================================
+   4. SEÇÕES DO PORTFÓLIO & ELEMENTOS DE TEXTO
+   ========================================================================== */
+
+/* Adiciona espaçamento entre as seções e uma linha sutil divisória */
+section {
+    padding: 35px 0;
+    border-bottom: 1px solid #F5F5F5; /* Linha fina cinza para separação visual */
+}
+
+/* Remove a linha divisória da última seção para acabamento limpo */
+section:last-of-type {
+    border-bottom: none;
+}
+
+/* Títulos de cada seção estilizados com uma linha dourada abaixo */
+h2 {
+    color: #111111; /* Preto */
+    font-size: 1.4em;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+    display: inline-block;
+    border-bottom: 2px solid #D4AF37; /* Borda dourada de separação visual */
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+}
+
+/* Subtítulos internos das seções */
+h3 {
+    color: #D4AF37; /* Dourado */
+    font-size: 1.15em;
+    font-weight: 400;
+    margin-top: 0;
+}
+
+/* Formatação das tags de destaque solicitadas */
+strong {
+    color: #111111;
+    font-weight: 600;
+}
+
+em {
+    color: #D4AF37; /* Destaca palavras em itálico usando a cor dourada */
+    font-style: italic;
+}
+
+mark {
+    background-color: #FFF9C4; /* Fundo amarelo bem claro e suave */
+    color: #111111;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+/* Estilização das listas internas do conteúdo */
+ul, ol {
+    padding-left: 20px;
+    color: #333333;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================================================
+   5. DESAFIO EXTRA: CARDS DE HOBBIES
+   ========================================================================== */
+
+/* Cria o alinhamento em blocos para os hobbies modernos */
+.hobbies-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px; /* Espaço entre os cartões */
+    margin: 20px 0;
+}
+
+/* Estiliza cada cartão de hobby individualmente */
+.hobby-card {
+    background-color: #FAFAFA;
+    border: 1px solid #EAEAEE;
+    padding: 10px 20px;
+    border-radius: 20px; /* Deixa o formato de pílula/cartão redondo */
+    font-size: 0.9em;
+    color: #1A1A1A;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    transition: all 0.3s ease; /* Transição para animação suave no hover */
+}
+
+/* Efeito de animação ao passar o mouse nos cartões de hobbies */
+.hobby-card:hover {
+    background-color: #111111; /* Inverte o fundo para preto */
+    color: #FFFFFF; /* Texto vira branco */
+    border-color: #D4AF37; /* Borda brilha em dourado */
+    transform: translateY(-3px); /* Move o card levemente para cima */
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2); /* Sombra dourada sutil */
+}
+
+
+/* ==========================================================================
+   6. IMAGENS
+   ========================================================================== */
+
+/* Container estrutural para organizar as fotos e suas legendas */
+.imagem-container {
+    text-align: center;
+    margin: 30px 0 10px;
+    padding: 15px;
+    background-color: #FAFAFA;
+    border-radius: 6px;
+}
+
+/* Aplica os ajustes obrigatórios nas imagens (Tamanho, cantos arredondados) */
+.portfolio-img {
+    max-width: 100%; /* Faz a imagem ser responsiva e se ajustar à tela */
+    height: auto;
+    max-height: 350px; /* Impede que a foto fique gigante na tela */
+    border-radius: 6px; /* Arredondamento dos cantos exigido no requisito */
+    border: 1px solid #E0E0E0; /* Borda fina ao redor da foto */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Sombra suave na imagem */
+    object-fit: cover; /* Recorta a imagem proporcionalmente caso mude de tamanho */
+}
+
+/* Texto descritivo/legenda abaixo das fotos */
+.imagem-container p {
+    font-style: italic;
+    color: #777777;
+    font-size: 0.85em;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================================================
+   7. RODAPÉ (FOOTER)
+   ========================================================================== */
+
+/* Rodapé escuro combinando com o cabeçalho e destacando a mensagem final */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #111111; /* Fundo Preto */
+    color: #FFFFFF; /* Texto Branco */
+    font-size: 0.85em;
+    letter-spacing: 1px;
+    margin-top: 60px;
+    border-top: 2px solid #D4AF37; /* Detalhe superior em ouro */
+}
