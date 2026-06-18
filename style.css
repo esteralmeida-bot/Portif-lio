@@ -2,7 +2,7 @@
    1. ESTILIZAÇÃO GERAL DA PÁGINA 
    ========================================================================== */
 
-/* Define a fonte minimalista, cor do texto padrão e o fundo rosa claro de todo o site */
+/* Define a fonte, cor do texto padrão e o fundo rosa claro de todo meu site */
 body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Fonte limpa e minimalista */
     letter-spacing: 0.5px; /* Espaçamento sutil entre as letras */
@@ -103,7 +103,7 @@ nav ul li a:hover {
 
 
 /* ==========================================================================
-   4. SEÇÕES DO PORTFÓLIO & ELEMENTOS DE TEXTO
+   4. SEÇÕES DO Meu PORTFÓLIO e ELEMENTOS DE TEXTO
    ========================================================================== */
 
 /* Adiciona espaçamento entre as seções e uma linha sutil divisória */
@@ -169,7 +169,7 @@ li {
 
 
 /* ==========================================================================
-   5. DESAFIO EXTRA: CARDS DE HOBBIES
+   5. DESAFIO EXTRA
    ========================================================================== */
 
 /* Cria o alinhamento em blocos para os hobbies modernos */
@@ -206,7 +206,7 @@ li {
    6. IMAGENS
    ========================================================================== */
 
-/* Container estrutural para organizar as fotos e suas legendas */
+/* Container estrutural para organizar as minhas fotos e legendas */
 .imagem-container {
     text-align: center;
     margin: 30px 0 10px;
